@@ -19,5 +19,7 @@ Desenvolvendo atividades acadêmicas
 * Onde me encontrar? ☺
 - Pode entrar em contato comigo pela minha rede social mais ativa:
 - Instagram: @pdantaxs
+- Ou entre em contato comigo pelo meu meu e-mail acadêmico:
+- dantas.pietro09@aluno.ifce.edu.br
 
 <p align="center"> <sub>Feito por Pietro Dantas • IFCE — Campus Maranguape</sub> </p>
