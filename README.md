@@ -1,4 +1,4 @@
-## Oie, me chamo Pietro Dantas
+## Oie, me chamo Pietro Dantas 𓀤
 ## Bem vindo ao meu perfil no GitHub :)
 
 ## Sobre mim
@@ -8,17 +8,16 @@ Atualmente, estudo Python, SQL, HTML e outras tecnologias relacionadas ao curso.
 
 Este perfil tem um objetivo principalmente acadêmico, como parte da minha jornada no IFCE.
 
-* Tecnologias
+* Tecnologias 𐓏
 -Python
 -SQL
 -HTML
 Entre outras tecnologias estudadas durante o curso.
-📖 Atualmente
-🎓 4º semestre de Informática
-📚 Desenvolvendo atividades acadêmicas
+Atualmente, estou no 4º semestre do curso.
+Desenvolvendo atividades acadêmicas
 
-* Onde me encontrar?
+* Onde me encontrar? ☺
 - Pode entrar em contato comigo pela minha rede social mais ativa:
-Instagram: @pdantaxs
+- Instagram: @pdantaxs
 
 <p align="center"> <sub>Feito por Pietro Dantas • IFCE — Campus Maranguape</sub> </p>
